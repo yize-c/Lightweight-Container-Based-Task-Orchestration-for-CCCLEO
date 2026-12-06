@@ -1,0 +1,11 @@
+system,run,seconds
+orchestrator,1,2.46
+orchestrator,2,2.91
+orchestrator,3,3.10
+orchestrator,4,2.84
+orchestrator,5,3.17
+k3s,1,3.49
+k3s,2,3.84
+k3s,3,3.95
+k3s,4,3.96
+k3s,5,3.77

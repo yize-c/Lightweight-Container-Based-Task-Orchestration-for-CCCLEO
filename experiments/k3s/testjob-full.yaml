@@ -1,0 +1,22 @@
+# All five job fields, Kubernetes style:
+# {"image":"cccleo-testjob:local","command":["/testjob","hi"],
+#  "env":{"RUN_ID":"7"},"node_target":"w1","max_retries":2}
+apiVersion: batch/v1
+kind: Job
+metadata:
+  generateName: testjob-
+spec:
+  backoffLimit: 1
+  template:
+    spec:
+      restartPolicy: Never
+      nodeSelector:
+        kubernetes.io/hostname: w1
+      containers:
+        - name: testjob
+          image: cccleo-testjob:local
+          imagePullPolicy: Never
+          command: ["/testjob", "hi"]
+          env:
+            - name: RUN_ID
+              value: "7"

@@ -1,0 +1,15 @@
+# The same job as {"image":"cccleo-testjob:local","max_retries":2}
+# written as a Kubernetes Job, so it can run on K3s for comparison.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  generateName: testjob-
+spec:
+  backoffLimit: 1              # 1 retry = 2 attempts in total (max_retries: 2)
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: testjob
+          image: cccleo-testjob:local
+          imagePullPolicy: Never # image is imported locally, not pulled
