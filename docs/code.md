@@ -67,9 +67,12 @@ See `ApplyStatus` in [`controller/store.go`](../controller/store.go).
 
 ## Not built yet
 
-Image caching experiment, K3s comparison, Power BI dashboard.
+Resource limits and timeouts for jobs, repeated (cron-style) jobs,
+re-sending a push that failed, saving jobs to a database. Image caching
+was estimated, not measured.
 
 ## Experiments
 
-Push vs pull under emulated network conditions (tc/netem): see
+Push vs pull under emulated network conditions (tc/netem), the K3s
+comparison, and the other research questions: see
 [experiments/README.md](../experiments/README.md).

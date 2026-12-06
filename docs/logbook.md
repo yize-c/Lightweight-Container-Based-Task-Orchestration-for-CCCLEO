@@ -31,6 +31,17 @@
 - Model predicted pull catches up with push at ~1 s extra RTT; confirmed at 1000 and 1500 ms
 - Found that pull overloads first at very high delay because each worker runs one job at a time
 - Repeated every run 3 times for final numbers; results held (tie at 1000 ms, pull faster at 1500 ms)
+- Changed scope: dropped Azure IoT Hub and Jira, chose Power BI for the result charts; posted the midterm update
+
+**Week of Nov 16, 2026**
+- Answered classmates' questions on the midterm update (which remaining item adds the most; what the job's image field does)
+
+**Week of Nov 30, 2026**
+- Answered the instructor's questions: in-memory job store, repeated jobs, how results are collected, protection against harmful jobs
+- K3s comparison (k3d, 1 server + 1 agent): idle memory 912 MiB vs 8 MiB for this system; one job 3.8 s vs 2.9 s
+- Compared the job spec with a Kubernetes Job: 1 line of JSON vs 13 lines of YAML, but no resource limits or timeouts
+- Estimated image download times: a 45 MB image takes ~12 min at 500 kbps vs ~1 s when cached
+- Added a Power BI export to the analysis script and started the Power BI charts
 
 **Next**
-- Final presentation video (Dec 4), report (Dec 14), website final (Dec 21)
+- Finish the Power BI charts, record the final presentation video, report (Dec 14), website final (Dec 21)

@@ -6,12 +6,14 @@
 
 ## Final presentation — due Dec 4, 2026
 
-*Planned.* Video presentation (about 15 minutes) covering:
+*In progress.* Video presentation (about 15 minutes) covering:
 
 - The problem: running tasks on a testbed with slow, unreliable links
-- System design: controller, worker, push vs pull
+- System design: controller, worker, push vs pull, the job format
 - Experiment setup with `tc/netem` and the analytical model
-- Results and what they mean for CCCLEO
+- Results for all four research questions: push vs pull, resource use
+  vs K3s, job spec vs Kubernetes YAML, image caching
+- Design choices and limitations, and what it all means for CCCLEO
 
 Video and slides will be linked here.
 
