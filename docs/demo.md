@@ -6,7 +6,9 @@
 
 ## Final presentation — due Dec 4, 2026
 
-*In progress.* Video presentation (about 15 minutes) covering:
+**Video:** [Watch the presentation on YouTube](https://youtu.be/_l70k_K7Iyo) (about 15 minutes)
+
+It covers:
 
 - The problem: running tasks on a testbed with slow, unreliable links
 - System design: controller, worker, push vs pull, the job format
@@ -15,11 +17,11 @@
   vs K3s, job spec vs Kubernetes YAML, image caching
 - Design choices and limitations, and what it all means for CCCLEO
 
-Video and slides will be linked here.
-
 ## Demo
 
-*Planned.* A short screen recording of the system running: submitting
-jobs, the worker running them, and `/metrics` updating.
+**Video:** [Watch the demo on YouTube](https://youtu.be/lSK0s3GXfuM)
+
+A short screen recording of the system: submitting a job, the worker
+picking it up and starting the container, and the result coming back.
 
 To try it yourself, see [Code](code.md).

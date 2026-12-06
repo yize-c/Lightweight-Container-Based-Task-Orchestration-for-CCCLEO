@@ -45,8 +45,8 @@ Go, Docker, REST/HTTP, Linux `tc/netem`, K3s (baseline), Power BI
 | Oct 27–Nov 9 | Worker agent, push/pull scheduling, end-to-end testing | Done |
 | Nov 10–16 | Network emulation with `tc/netem`, push vs pull experiments (3 runs each), analytical model | Done |
 | Nov 17–Dec 5 | K3s comparison, job spec comparison, image caching estimate | Done |
-| Nov 17–Dec 5 | Power BI charts of the results | In progress |
-| Nov 24–Dec 4 | Final presentation video (due Dec 4) | In progress (late) |
+| Nov 17–Dec 5 | Power BI charts of the results | Done |
+| Nov 24–Dec 4 | Final presentation video (due Dec 4) | Done (Dec 5) |
 | Dec 5–14 | Final report (due Dec 14) | Planned |
 | Dec 15–21 | Website finalized (due Dec 21) | Planned |
 

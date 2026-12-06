@@ -42,6 +42,8 @@
 - Compared the job spec with a Kubernetes Job: 1 line of JSON vs 13 lines of YAML, but no resource limits or timeouts
 - Estimated image download times: a 45 MB image takes ~12 min at 500 kbps vs ~1 s when cached
 - Added a Power BI export to the analysis script and started the Power BI charts
+- Finished the Power BI charts and used them in the slides
+- Recorded the demo and the final presentation video, posted both on YouTube (Dec 5)
 
 **Next**
-- Finish the Power BI charts, record the final presentation video, report (Dec 14), website final (Dec 21)
+- Final report (Dec 14), website final (Dec 21)

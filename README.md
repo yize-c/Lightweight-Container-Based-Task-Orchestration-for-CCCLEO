@@ -54,8 +54,8 @@ question 4 is an estimate from image size and bandwidth.
 |---|---|
 | Student | Yi-Ze Chen |
 | Course | CSC 579, Fall 2026, University of Victoria |
-| Current phase | Power BI charts and final presentation (Dec 2026) |
-| Final presentation | December 4, 2026 |
+| Current phase | Final report (Dec 2026) |
+| Final presentation | [Video](https://youtu.be/_l70k_K7Iyo) · [Demo](https://youtu.be/lSK0s3GXfuM) |
 | Final report | December 14, 2026 |
 | Source code | this repository ([how to run](docs/code.md)) |
 
