@@ -137,6 +137,37 @@ for key in keys:
 with open(os.path.join(RES, "summary.csv"), "w", newline="") as f:
     csv.writer(f).writerows([header] + rows)
 
+# Same numbers as plain values (no "%", no "-") for Power BI / Excel.
+# kind lets a chart filter one group: delay, loss or outage.
+def kind(profile):
+    if profile == "out":
+        return "outage"
+    return "loss" if profile.startswith("l") else "delay"   # base counts as delay 0
+
+
+def num(x):
+    return "" if x is None else round(x, 1)
+
+
+pbi = [["profile", "kind", "mode", "extra_rtt_ms", "loss_pct", "gap_s", "runs",
+        "completion", "completion_model", "sched_mean_ms", "sched_model_ms",
+        "total_mean_ms", "total_model_ms"]]
+for key in keys:
+    profile, mode = key
+    rs = runs[key]
+    meta = rs[0]["meta"]
+    loss = re.search(r"loss (\d+)%", meta["netem"])
+    m_sched, m_total, m_comp = model(profile, mode, meta)
+    pbi.append([profile, kind(profile), mode, extra_rtt_ms(meta["netem"]),
+                int(loss.group(1)) if loss and profile != "out" else 0,
+                meta.get("gap_s", ""), len(rs),
+                round(sum(r["done"] for r in rs) / max(1, sum(r["n"] for r in rs)), 3),
+                "" if m_comp is None else round(m_comp, 3),
+                num(pooled(key, "sched")), num(m_sched),
+                num(pooled(key, "total")), num(m_total)])
+with open(os.path.join(RES, "powerbi.csv"), "w", newline="") as f:
+    csv.writer(f).writerows(pbi)
+
 # Markdown table: paste straight into the report / logbook
 print("R (fixed cost from base runs, ms):",
       {k: fmt(v) for k, v in R.items()})
@@ -145,4 +176,4 @@ print("| " + " | ".join(header) + " |")
 print("|" + "---|" * len(header))
 for r in rows:
     print("| " + " | ".join(str(c) for c in r) + " |")
-print(f"\nSaved {os.path.join('results', 'summary.csv')}")
+print(f"\nSaved {os.path.join('results', 'summary.csv')} and {os.path.join('results', 'powerbi.csv')}")
